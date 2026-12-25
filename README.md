@@ -11,6 +11,12 @@
 The **ModuCard CM5 Module** is a carrier board for the **Raspberry Pi Compute Module 5**.
 It is designed to interface with the  [ModuCard backplane](https://github.com/KoNarRobotics/ModuCard-backplane), to create a more complex electronics system.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=pE0hUQ_eaPs">
+    <img src="img/renders/video-thumbnail.webp" width="80%" alt="Watch the ModuCard CM5 module showcase video on YouTube">
+  </a>
+</p>
+
 The module breaks out selected CM5 interfaces to front-panel connectors and it interfaces with the backplane.
 
 ### Key Features
